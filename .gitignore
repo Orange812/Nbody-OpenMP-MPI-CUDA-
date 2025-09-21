@@ -1,0 +1,61 @@
+# Compiled binaries
+*.o
+*.exe
+*.out
+*.so
+*.dylib
+*.dll
+
+# Executable files
+sequential
+openMP
+mpi
+mpi_openmp
+cuda_simulation_modified
+cuda_simulation_modified_*
+
+# Output files
+*_output.txt
+*_results.txt
+parallel_output.txt
+sequential_output.txt
+openmp_output.txt
+openMP_results.txt
+mpi_results.txt
+mpi_openmp_results.txt
+particle_output.txt
+particle_simulation_output.txt
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# CUDA files
+*.ptx
+*.cubin
+
+# Backup files
+*.bak
+*.backup
